@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Question 01/02</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- Question Banner -->
+    <section class="question-box">
+      <div class="question-badge">
+        <span class="label">Question</span>
+        <span class="number">01/02</span>
+      </div>
+      <div class="question-text">
+        <p>
+          Below are three options on how to respond to the scenario above.
+          Image question the client side pings you and tells that they have a
+          personal emergency and will need to be away from work.
+        </p>
+        <p class="prompt-sub">You will ...</p>
+      </div>
+    </section>
+
+    <!-- Instruction Line -->
+    <p class="instruction">
+      Below are three options on how to respond to the scenario above. Please
+      choose the response that resonates most with you and click
+      <strong>Next</strong> to proceed.
+    </p>
+
+    <!-- Options Grid -->
+    <form id="quiz-form">
+      <div class="options-grid">
+        <label class="option-card">
+          <img
+            src="images/iron-man-2560x2494-infinity-gauntlet-hd-16412.jpg"
+            alt="Option 1"
+          />
+          <input type="checkbox" name="answer" value="1" />
+        </label>
+
+        <label class="option-card">
+          <img
+            src="images/Complex_eLearning_322W_322H.png"
+            alt="Complex eLearning"
+          />
+          <input type="checkbox" name="answer" value="2" />
+        </label>
+
+        <label class="option-card">
+          <img src="images/ELearning.png" alt="eLearning" />
+          <input type="checkbox" name="answer" value="3" />
+        </label>
+
+        <label class="option-card">
+          <img
+            src="images/Medium_Complexity_E_Learning_322W_322H.png"
+            alt="Medium Complexity eLearning"
+          />
+          <input type="checkbox" name="answer" value="4" />
+        </label>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="submit-wrapper">
+        <button type="submit" id="submit-btn" disabled>Submit</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
